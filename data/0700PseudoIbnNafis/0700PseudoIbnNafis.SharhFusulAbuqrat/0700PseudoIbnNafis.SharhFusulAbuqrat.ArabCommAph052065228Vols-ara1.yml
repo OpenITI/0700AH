@@ -1,6 +1,6 @@
 00#VERS#CLENGTH##: 206972
 00#VERS#LENGTH###: 47224
-00#VERS#URI######: 0687PseudoIbnNafis.SharhFusulAbuqrat.ArabCommAph052065228Vols-ara1
+00#VERS#URI######: 0700PseudoIbnNafis.SharhFusulAbuqrat.ArabCommAph052065228Vols-ara1
 80#VERS#BASED####: permalink, permalink, permalink
 80#VERS#COLLATED#: permalink, permalink, permalink
 80#VERS#LINKS####: vol1@https://doi.org/10.3927/52065228,
@@ -19,12 +19,5 @@
     (without access to (scans of) the original manuscripts).
     Folio numbers of the different witnesses were
     converted to OpenITI mARkdown page numbers.
-    All paratextual elements
-    (introductions, footnotes, indices, ...)
-    removed by HRH and MGR (OpenITI Clean operation, 2023)
-    Link to the text file as it was before it was cleaned:
-    https://raw.githubusercontent.com/OpenITI/0700AH/pre-
-    clean/data/0687IbnNafis/0687IbnNafis.SharhFusulAbuqrat/0687IbnNafis.SharhFusulAbuqrat.ArabCommAph052065228Vols-
-    ara1.completed
 90#VERS#DATE#####: 2022-07-05
 90#VERS#ISSUES###: PRIMARY_VERSION, CLEANED_VERSION
